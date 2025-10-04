@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Sederhana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>Todo List</h1>
+        <form id="task-form" class="input-area">
+            <input type="text" id="task-input" placeholder="ADD TODO..." required>
+            
+            <input type="date" id="due-date-input" value="" required>
+
+            <button type="submit" class="add-btn">+</button>
+        </form>
+
+        <div class="controls-area">
+            <button id="filter-btn" class="control-btn">FILTER</button>
+            <button id="delete-all-btn" class="control-btn delete-all-btn">DELETE ALL</button>
+        </div>
+
+        <div class="list-area">
+            <table class="task-table">
+                <thead>
+                    <tr>
+                        <th>TASK</th>
+                        <th>DUE DATE</th>
+                        <th>STATUS</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+                <tbody id="task-list">
+                    <tr>
+                        <td colspan="4" class="no-task-found">No Task Found!</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

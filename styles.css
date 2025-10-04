@@ -1,0 +1,176 @@
+/* Styling dasar untuk body */
+body {
+    font-family: sans-serif;
+    background-color: #1a1a2e; /* Warna latar belakang gelap */
+    color: #e0e0e0; /* Warna teks terang */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Posisikan di atas */
+    min-height: 100vh;
+    padding-top: 50px;
+    margin: 0;
+}
+
+/* Container utama To-Do List */
+.todo-container {
+    background-color: #2c2c44; /* Warna kartu gelap */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+}
+
+/* Area input untuk menambah tugas */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-area input[type="text"],
+.input-area input[type="date"] {
+    padding: 10px;
+    border: 1px solid #4a4a6e;
+    border-radius: 5px;
+    background-color: #3b3b5c;
+    color: #e0e0e0;
+    flex-grow: 1; /* Biarkan input mengambil ruang yang tersedia */
+}
+
+.input-area input[type="text"] {
+    flex-basis: 50%; /* Prioritaskan input teks */
+}
+
+.input-area input[type="date"] {
+    flex-basis: 35%; /* Prioritaskan input tanggal */
+}
+
+/* Tombol Tambah (+) */
+.add-btn {
+    background-color: #7b43a5; /* Warna ungu/biru gelap */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    flex-shrink: 0; /* Jangan biarkan menyusut */
+}
+
+.add-btn:hover {
+    background-color: #9258c7;
+}
+
+/* Area kontrol (Filter dan Delete All) */
+.controls-area {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.control-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Tombol Filter */
+#filter-btn {
+    background-color: #4a4a6e; /* Warna abu-abu gelap */
+    color: #e0e0e0;
+}
+
+#filter-btn:hover {
+    background-color: #5c5c82;
+}
+
+/* Tombol Delete All */
+.delete-all-btn {
+    background-color: #a54343; /* Warna merah gelap */
+    color: white;
+}
+
+.delete-all-btn:hover {
+    background-color: #c75858;
+}
+
+/* Styling Tabel */
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #3b3b5c; /* Latar belakang tabel */
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.task-table th {
+    background-color: #4a4a6e; /* Header tabel */
+    color: #e0e0e0;
+    text-align: left;
+    padding: 10px;
+    font-size: 0.8em;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+.task-table td {
+    padding: 10px;
+    border-top: 1px solid #4a4a6e;
+    color: #e0e0e0;
+    font-size: 0.9em;
+}
+
+/* Baris tugas */
+.task-item.completed {
+    background-color: #435c43; /* Latar belakang hijau untuk tugas selesai */
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+/* Teks "No Task Found!" */
+.no-task-found {
+    text-align: center;
+    font-style: italic;
+    color: #8888aa;
+    padding: 20px !important;
+}
+
+/* Tombol aksi (Selesai/Hapus) */
+.action-btn {
+    background: none;
+    border: none;
+    color: #7b43a5;
+    cursor: pointer;
+    margin-right: 5px;
+    font-size: 1em;
+}
+
+.action-btn.delete {
+    color: #a54343;
+}
+
+.action-btn:hover {
+    opacity: 0.7;
+}
+
+/* Styling untuk status 'Pending' */
+.status-pending {
+    color: #e0b043; /* Kuning/Oranye */
+    font-weight: bold;
+}
+
+/* Styling untuk status 'Completed' */
+.status-completed {
+    color: #43a543; /* Hijau */
+    font-weight: bold;
+}
